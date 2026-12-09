@@ -50,6 +50,26 @@
       "id": "byvn",
       "name": "BYVN",
       "scriptUrl": "https://byvn.net/s7se"
+    },
+    {
+      "id": "avtox",
+      "name": "AV18",
+      "scriptUrl": "https://iptv.org.ua/iptv/avtox.m3u"
+    },
+    {
+      "id": "khanh71",
+      "name": "AIO TV",
+      "scriptUrl": "https://raw.githubusercontent.com/khanh71/All-In-One-IPTV/main/http-iptv.m3u"
+    },
+    {
+      "id": "vietxiaomi",
+      "name": "Vietxiaomi",
+      "scriptUrl": "https://raw.githubusercontent.com/vietng228/m3u/refs/heads/main/new.m3u"
+    },
+    {
+      "id": "tttt",
+      "name": "TTTT Sport",
+      "scriptUrl": "https://thtt.pages.dev/tttt.m3u"
     }
     
   ]
