@@ -1,7 +1,7 @@
 {
-    "latestVersionCode": 106,
+    "latestVersionCode": 107,
 	"forceupdate": false,
-    "latestVersionName": "1.9.8",
-	"releaseNotes": "Install all on click \nNew type extension",
+    "latestVersionName": "1.9.9",
+	"releaseNotes": "Install all on click \nNew type extension \nFix OOM",
     "downloadUrl": "https://raw.githubusercontent.com/Cine-art/Cine/refs/heads/main/cine.apx"
 }
