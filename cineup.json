@@ -1,7 +1,7 @@
 {
-    "latestVersionCode": 108,
-	"forceupdate": false,
-    "latestVersionName": "2.0.0",
-	"releaseNotes": "Install all on click \nNew type extension \nFix OOM",
+    "latestVersionCode": 109,
+	"forceupdate": true,
+    "latestVersionName": "2.0.1",
+	"releaseNotes": "Support Cloudflare Cookie \nNew type extension \nFilter&Search extension",
     "downloadUrl": "https://raw.githubusercontent.com/Cine-art/Cine/refs/heads/main/cine.apx"
 }
